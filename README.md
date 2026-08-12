@@ -6,10 +6,20 @@
 
 I build practical projects for Minecraft servers, Fabric clients, automation workflows, and public developer portfolios. My focus is simple: make tools that work, document them clearly, and package them like real products.
 
+[![Java](https://img.shields.io/badge/Java-0f1117?style=for-the-badge&logo=openjdk&logoColor=white)](https://github.com/R3DPR0XY)
+[![Gradle](https://img.shields.io/badge/Gradle-475569?style=for-the-badge&logo=gradle&logoColor=white)](https://github.com/R3DPR0XY)
+[![Maven](https://img.shields.io/badge/Maven-e23d28?style=for-the-badge&logo=apachemaven&logoColor=white)](https://github.com/R3DPR0XY)
+[![Fabric](https://img.shields.io/badge/Fabric-00a6a6?style=for-the-badge)](https://github.com/R3DPR0XY)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2e5aa8?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/R3DPR0XY)
+
 ```text
 R3DPR0XY / forge-ready development
 Java      Gradle      Maven      Fabric      Paper      GitHub Actions
 ```
+
+## Currently Building
+
+**R3DPR0XY Forge Maps**: an original showcase format for turning technical repositories into recognizable public assets.
 
 ## Main Lane
 
@@ -25,11 +35,11 @@ Java      Gradle      Maven      Fabric      Paper      GitHub Actions
 | Project | Type | Focus |
 | --- | --- | --- |
 | [Portfolio Tools](https://github.com/R3DPR0XY/portfolio-tools) | Portfolio repository | Public collection of mods, plugins, examples, docs, and automation workflows. |
-| Kagerov | Fabric mod | Client-side Minecraft systems, interfaces, visual tooling, and book/symbol utilities. |
-| LootPanel | Fabric mod | Container loot readability, grouped item summaries, and cleaner inventory inspection. |
-| Betterchat | Fabric mod | Minecraft chat interface improvements and client-side customization. |
-| MPersonagem | Paper plugin | Roleplay character system with menus, attributes, persistent storage, and hooks. |
-| CreditsRewards | Paper plugin | Commercial credits, missions, rewards, NPC shops, and SQL persistence design. |
+| [Kagerov](https://github.com/R3DPR0XY/portfolio-tools/tree/main/mods/kagerov) | Fabric mod | Client-side Minecraft systems, interfaces, visual tooling, and book/symbol utilities. |
+| [LootPanel](https://github.com/R3DPR0XY/portfolio-tools/tree/main/mods/lootpanel) | Fabric mod | Container loot readability, grouped item summaries, and cleaner inventory inspection. |
+| [Betterchat](https://github.com/R3DPR0XY/portfolio-tools/tree/main/mods/betterchat) | Fabric mod | Minecraft chat interface improvements and client-side customization. |
+| [MPersonagem](https://github.com/R3DPR0XY/portfolio-tools/tree/main/plugins/mpersonagem) | Paper plugin | Roleplay character system with menus, attributes, persistent storage, and hooks. |
+| [CreditsRewards](https://github.com/R3DPR0XY/portfolio-tools/tree/main/plugins/creditsrewards) | Paper plugin | Commercial credits, missions, rewards, NPC shops, and SQL persistence design. |
 
 ## R3DPR0XY Forge Maps
 
@@ -76,10 +86,20 @@ Docs:      README systems, case studies, technical maps
 
 Eu crio projetos praticos para servidores Minecraft, clientes Fabric, automacoes e portfolios publicos de desenvolvimento. Meu foco e direto: fazer ferramentas que funcionam, documentar com clareza e empacotar os projetos como produtos reais.
 
+[![Java](https://img.shields.io/badge/Java-0f1117?style=for-the-badge&logo=openjdk&logoColor=white)](https://github.com/R3DPR0XY)
+[![Gradle](https://img.shields.io/badge/Gradle-475569?style=for-the-badge&logo=gradle&logoColor=white)](https://github.com/R3DPR0XY)
+[![Maven](https://img.shields.io/badge/Maven-e23d28?style=for-the-badge&logo=apachemaven&logoColor=white)](https://github.com/R3DPR0XY)
+[![Fabric](https://img.shields.io/badge/Fabric-00a6a6?style=for-the-badge)](https://github.com/R3DPR0XY)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2e5aa8?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/R3DPR0XY)
+
 ```text
 R3DPR0XY / desenvolvimento pronto para forge
 Java      Gradle      Maven      Fabric      Paper      GitHub Actions
 ```
+
+## Construindo Agora
+
+**R3DPR0XY Forge Maps**: um formato original de showcase para transformar repositorios tecnicos em assets publicos reconheciveis.
 
 ## Linha Principal
 
@@ -95,11 +115,11 @@ Java      Gradle      Maven      Fabric      Paper      GitHub Actions
 | Projeto | Tipo | Foco |
 | --- | --- | --- |
 | [Portfolio Tools](https://github.com/R3DPR0XY/portfolio-tools) | Repositorio de portfolio | Colecao publica de mods, plugins, exemplos, docs e automacoes. |
-| Kagerov | Mod Fabric | Sistemas client-side para Minecraft, interfaces, ferramentas visuais e utilitarios de livros/simbolos. |
-| LootPanel | Mod Fabric | Leitura melhor de containers, agrupamento de itens iguais e inspecao de loot mais limpa. |
-| Betterchat | Mod Fabric | Melhorias na interface de chat do Minecraft e customizacao client-side. |
-| MPersonagem | Plugin Paper | Sistema de personagens para roleplay com menus, atributos, armazenamento persistente e hooks. |
-| CreditsRewards | Plugin Paper | Creditos, missoes, recompensas, lojas via NPC e persistencia SQL com foco comercial. |
+| [Kagerov](https://github.com/R3DPR0XY/portfolio-tools/tree/main/mods/kagerov) | Mod Fabric | Sistemas client-side para Minecraft, interfaces, ferramentas visuais e utilitarios de livros/simbolos. |
+| [LootPanel](https://github.com/R3DPR0XY/portfolio-tools/tree/main/mods/lootpanel) | Mod Fabric | Leitura melhor de containers, agrupamento de itens iguais e inspecao de loot mais limpa. |
+| [Betterchat](https://github.com/R3DPR0XY/portfolio-tools/tree/main/mods/betterchat) | Mod Fabric | Melhorias na interface de chat do Minecraft e customizacao client-side. |
+| [MPersonagem](https://github.com/R3DPR0XY/portfolio-tools/tree/main/plugins/mpersonagem) | Plugin Paper | Sistema de personagens para roleplay com menus, atributos, armazenamento persistente e hooks. |
+| [CreditsRewards](https://github.com/R3DPR0XY/portfolio-tools/tree/main/plugins/creditsrewards) | Plugin Paper | Creditos, missoes, recompensas, lojas via NPC e persistencia SQL com foco comercial. |
 
 ## R3DPR0XY Forge Maps
 
