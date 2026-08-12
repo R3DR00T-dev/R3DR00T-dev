@@ -11,6 +11,7 @@ I build practical projects for Minecraft servers, Fabric clients, automation wor
 [![Maven](https://img.shields.io/badge/Maven-e23d28?style=for-the-badge&logo=apachemaven&logoColor=white)](https://github.com/R3DPR0XY)
 [![Fabric](https://img.shields.io/badge/Fabric-00a6a6?style=for-the-badge)](https://github.com/R3DPR0XY)
 [![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2e5aa8?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/R3DPR0XY)
+[![Sponsor](https://img.shields.io/badge/Sponsor-R3DPR0XY-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/R3DPR0XY)
 
 ```text
 R3DPR0XY / forge-ready development
@@ -77,6 +78,7 @@ Docs:      README systems, case studies, technical maps
 - [Portfolio Tools](https://github.com/R3DPR0XY/portfolio-tools)
 - [Technical portfolio repository](https://github.com/R3DPR0XY/portfolio-tools#readme)
 - [Forge Maps example](https://github.com/R3DPR0XY/portfolio-tools/blob/main/docs/forge-maps/github-actions-release-rail.html)
+- [Sponsor my work](https://github.com/sponsors/R3DPR0XY)
 
 ---
 
@@ -91,6 +93,7 @@ Eu crio projetos praticos para servidores Minecraft, clientes Fabric, automacoes
 [![Maven](https://img.shields.io/badge/Maven-e23d28?style=for-the-badge&logo=apachemaven&logoColor=white)](https://github.com/R3DPR0XY)
 [![Fabric](https://img.shields.io/badge/Fabric-00a6a6?style=for-the-badge)](https://github.com/R3DPR0XY)
 [![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2e5aa8?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/R3DPR0XY)
+[![Sponsor](https://img.shields.io/badge/Sponsor-R3DPR0XY-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/R3DPR0XY)
 
 ```text
 R3DPR0XY / desenvolvimento pronto para forge
@@ -157,3 +160,4 @@ Docs:       READMEs, estudos de caso, mapas tecnicos
 - [Portfolio Tools](https://github.com/R3DPR0XY/portfolio-tools)
 - [Repositorio tecnico de portfolio](https://github.com/R3DPR0XY/portfolio-tools#readme)
 - [Exemplo de Forge Maps](https://github.com/R3DPR0XY/portfolio-tools/blob/main/docs/forge-maps/github-actions-release-rail.html)
+- [Patrocinar meu trabalho](https://github.com/sponsors/R3DPR0XY)
