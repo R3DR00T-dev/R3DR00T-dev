@@ -1,5 +1,7 @@
 # R3DPR0XY
 
+**English first. [Versao em portugues](#r3dpr0xy-pt-br) below.**
+
 **Minecraft tooling, Java systems, release-ready plugins, and technical showcase maps.**
 
 I build practical projects for Minecraft servers, Fabric clients, automation workflows, and public developer portfolios. My focus is simple: make tools that work, document them clearly, and package them like real products.
@@ -65,3 +67,73 @@ Docs:      README systems, case studies, technical maps
 - [Portfolio Tools](https://github.com/R3DPR0XY/portfolio-tools)
 - [Technical portfolio repository](https://github.com/R3DPR0XY/portfolio-tools#readme)
 - [Forge Maps example](https://github.com/R3DPR0XY/portfolio-tools/blob/main/docs/forge-maps/github-actions-release-rail.html)
+
+---
+
+# R3DPR0XY PT-BR
+
+**Ferramentas para Minecraft, sistemas Java, plugins prontos para release e mapas tecnicos de showcase.**
+
+Eu crio projetos praticos para servidores Minecraft, clientes Fabric, automacoes e portfolios publicos de desenvolvimento. Meu foco e direto: fazer ferramentas que funcionam, documentar com clareza e empacotar os projetos como produtos reais.
+
+```text
+R3DPR0XY / desenvolvimento pronto para forge
+Java      Gradle      Maven      Fabric      Paper      GitHub Actions
+```
+
+## Linha Principal
+
+| Area | O que eu crio |
+| --- | --- |
+| Mods Fabric | Sistemas client-side, HUDs, telas, mixins, ferramentas visuais e utilidades de gameplay. |
+| Plugins Paper | Sistemas de roleplay, recompensas, comandos, menus, dados persistentes e mecanicas de servidor. |
+| Pipelines de release | Workflows do GitHub Actions que compilam, empacotam e publicam artefatos JAR. |
+| Showcases de projeto | READMEs, estudos de caso, mapas tecnicos e documentacao pronta para publicacao. |
+
+## Trabalhos em Destaque
+
+| Projeto | Tipo | Foco |
+| --- | --- | --- |
+| [Portfolio Tools](https://github.com/R3DPR0XY/portfolio-tools) | Repositorio de portfolio | Colecao publica de mods, plugins, exemplos, docs e automacoes. |
+| Kagerov | Mod Fabric | Sistemas client-side para Minecraft, interfaces, ferramentas visuais e utilitarios de livros/simbolos. |
+| LootPanel | Mod Fabric | Leitura melhor de containers, agrupamento de itens iguais e inspecao de loot mais limpa. |
+| Betterchat | Mod Fabric | Melhorias na interface de chat do Minecraft e customizacao client-side. |
+| MPersonagem | Plugin Paper | Sistema de personagens para roleplay com menus, atributos, armazenamento persistente e hooks. |
+| CreditsRewards | Plugin Paper | Creditos, missoes, recompensas, lojas via NPC e persistencia SQL com foco comercial. |
+
+## R3DPR0XY Forge Maps
+
+Estou criando um formato original de apresentacao tecnica: **Forge Maps**.
+
+Em vez de diagramas genericos, Forge Maps explicam um projeto com layouts reconheciveis:
+
+| Mapa | Objetivo |
+| --- | --- |
+| Release Rail | Mostra como codigo vira artefato testado ou release publica. |
+| Runtime Core | Mostra como um plugin transforma acoes de jogadores/admins em comportamento no servidor. |
+| Mod Circuit | Mostra como um mod Fabric conecta loader, entrypoint, mixins, telas, assets e JAR final. |
+| Showcase Board | Transforma um projeto em uma vitrine publica limpa, com cara de produto. |
+
+## Stack Atual
+
+```text
+Linguagens: Java, Markdown, YAML
+Build:      Gradle, Maven
+Minecraft: Fabric, Paper, conceitos Spigot/Bukkit
+CI/CD:      GitHub Actions, artefatos de release
+Docs:       READMEs, estudos de caso, mapas tecnicos
+```
+
+## O Que Eu Valorizo
+
+- Projetos que resolvem um caso de uso real.
+- Documentacao que um dono de servidor ou desenvolvedor consegue seguir.
+- Repositorios publicos com aparencia mantida, empacotada e confiavel.
+- Builds e releases que geram artefatos usaveis.
+- Uma identidade visual reconhecivel como R3DPR0XY.
+
+## Links
+
+- [Portfolio Tools](https://github.com/R3DPR0XY/portfolio-tools)
+- [Repositorio tecnico de portfolio](https://github.com/R3DPR0XY/portfolio-tools#readme)
+- [Exemplo de Forge Maps](https://github.com/R3DPR0XY/portfolio-tools/blob/main/docs/forge-maps/github-actions-release-rail.html)
